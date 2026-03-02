@@ -1,0 +1,371 @@
+/*
+@ASSESSME.USERID: dh3137
+@ASSESSME.AUTHOR: Danis Harmandic
+@ASSESSME.DESCRIPTION: Individual Project
+@ASSESSME.ANALYZE: YES
+*/
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #BABBAC;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #221709;
+}
+
+footer {
+    text-align: center;
+}
+
+/* Style for navigation */
+.navigation {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #473F35;
+    justify-content: center;
+    display: flex;
+}
+
+.navigation > li {
+    position: relative;
+    margin: 0 50px;
+
+}
+
+.navigation li a {
+    padding: 16px 22px;
+    color: #E7DFD4;
+    text-decoration: none;
+    background: #473F35;
+    display: block;
+}
+
+.navigation li a:hover {
+    background-color: #5f4d38;
+}
+
+.drop-pages {
+    position: absolute;
+    display: none;
+    top: 100%;
+    left: 0;
+    background-color: #473F35;
+    min-width: 150px;
+    z-index: 1;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.drop-pages li a {
+    padding: 10px 14px;
+    white-space: nowrap;
+}
+
+.drop.active .drop-pages {
+    display: block;
+}
+
+.drop-pages li a:hover {
+    background-color: #5f4d38;
+}
+
+/* Homepage image */
+.homepage-background {
+    position: relative;
+    width: 100%;
+}
+
+.homepage-background img {
+    width: 100%;
+    height: auto;
+}
+
+.image-text {
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    bottom: 1px;
+    left: 10px;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #473F35;
+    font-size: 4.5em;
+}
+
+/* Styles for different elements on the page like images, headings etc. */
+h2 {
+    color: #b47852;
+}
+
+a {
+    color: #934b1f;
+}
+
+a:hover {
+    color: #5a2b0f;
+}
+
+p, section {
+    margin: 10px;
+}
+
+.venice-sea {
+    display: block;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+}
+
+.venice-h2 {
+    color: #b47852;
+    text-align: center;
+}
+
+.history, .attraction, .art {
+    text-align: center;
+    color: #aa7e44;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3rem;
+}
+
+.painting {
+    display: block;
+    border-radius: 10px;
+    width: 600px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.zoom {
+    transition: transform 0.7s ease-in;
+}
+
+figcaption {
+    margin-top: 12px;
+    text-align: center;
+}
+
+.attractions {
+    display: block;
+    border-radius: 10px;
+    width: 300px;
+    height: auto;
+    margin: 10px;
+}
+
+.transport {
+    display: block;
+    border-radius: 10px;
+    width: 600px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.tips {
+    display: block;
+    border-radius: 10px;
+    width: 800px;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.ol li {
+    margin-bottom: 10px;
+}
+
+.ul li {
+    margin-bottom: 10px;
+}
+
+/* Style for the art page */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #EAC2AA;
+    box-shadow: 0 0 10px;
+}
+
+.ordered {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.art-img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px;
+}
+
+.title, .museum, .desc {
+    margin-top: 30px;
+}
+
+/*Style for the food page */
+.dish-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-content: center;
+    justify-items: center;
+}
+
+.dish {
+    background-color: #EAC2AA;
+    border: 1px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 250px;
+    text-align: center;
+    box-shadow: 2px 4px 8px black;
+}
+
+.dish img {
+    width: 80%;
+    height: auto;
+}
+
+.dish-desc {
+    padding: 10px;
+}
+
+.name-dish {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.carneval {
+    display: block;
+    border-radius: 10px;
+    width: 80%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.menu {
+    display: none;
+    background-color: #473F35;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.toggle:hover {
+    background-color: #5f4d38;
+}
+
+.toggle {
+    display: none;
+}
+
+@media screen and (max-width: 760px) {
+    .toggle {
+        display: block;
+        padding: 10px;
+        background-color: #473F35;
+        margin: 0;
+        text-align: center;
+        color: whitesmoke;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        margin: 0;
+        padding: 0;
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .navigation > li {
+        margin: 10px 0;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-size: 0.8rem;
+    }
+
+    h2 {
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    .history, .attraction, .art {
+        font-size: 2rem;
+        margin: 15px;
+    }
+
+    .image-text {
+
+    }
+
+    .painting, .transport, .tips {
+        width: 85%;
+        max-width: 600px;
+        margin: 20px auto;
+    }
+
+    .attractions {
+        width: 85%;
+        max-width: 300px;
+        margin: 20px auto;
+    }
+
+    .dish-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 0 auto;
+    }
+
+    .dish {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .dish img {
+        width: 100%;
+        height: auto;
+    }
+
+    .container {
+        max-width: 95%;
+        margin: 0 auto;
+        padding: 10px;
+    }
+
+    .list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .art-img {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .title, .museum, .desc {
+        margin-top: 15px;
+    }
+}
